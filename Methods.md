@@ -47,7 +47,10 @@ Set the dimlevel (0-65535) and fadetime (0-10000 ms)
 `setDimLevel(int dimLevel, int fadeTime);`
 
 ## Color temperature
-*Set the color temperature of the luminaires in Kelvin. The range differs per lamp type.*
+*Set the color temperature of the luminaires in Kelvin. The range differs per lamp type:*
+* PB:	1000 – 10000 K
+* mPB:	2700 – 10000 K
+* Hue:	2200 –  6500 K
 
 Set the color temperature (2000K-8000K)
 
