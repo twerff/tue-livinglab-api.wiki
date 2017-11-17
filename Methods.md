@@ -5,9 +5,9 @@ Setup the Enlight connection
 
 `setupEnlight(String IPaddress, int port);`
 
-Lightlab: IP=*"192.168.1.X"* and PORT=*11000*
+Lightlab: IP=*"192.168.1.63"* and PORT=*11000*
 
-Mujiplayer space: IP=*"192.168.1.X"* and PORT=*12000*
+Mujiplayer space: IP=*"192.168.1.102"* and PORT=*12000*
 
 ## Lamp selection
 Choose a lamp
